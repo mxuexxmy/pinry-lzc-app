@@ -1,0 +1,30 @@
+{
+  "name": "Pinry",
+  "package": "xyz.mxue.pinry",
+  "description": "瓷砖式图像板系统，旨在帮助用户轻松保存、标记和分享图像、视频和网页。",
+  "homepage": "",
+  "author": "overshard",
+  "app_features": [],
+  "subdomain": "pinry",
+  "version": "0.0.1",
+  "iconPath": "lzc-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "pinry_8086_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_getpinry_pinry": {
+    "originalImage": "getpinry/pinry",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/getpinry/pinry:9a619749ec5246e0",
+    "timestamp": "2025-02-09T08:23:24.206Z"
+  },
+  "pinry_volume_/data_action": "emptyDir",
+  "pinry_volume_/data_location": "app_data"
+}

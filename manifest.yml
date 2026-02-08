@@ -1,0 +1,21 @@
+lzc-sdk-version: "0.1"
+name: Pinry
+package: xyz.mxue.pinry
+version: 0.0.1
+description: 瓷砖式图像板系统，旨在帮助用户轻松保存、标记和分享图像、视频和网页。
+homepage: ""
+author: overshard
+application:
+  subdomain: pinry
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://pinry.xyz.mxue.pinry.lzcapp:80/
+services:
+  pinry:
+    image: registry.lazycat.cloud/mxuexxmy/getpinry/pinry:9a619749ec5246e0
+    binds:
+      - /lzcapp/var/data:/data
